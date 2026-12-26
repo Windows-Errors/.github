@@ -28,6 +28,8 @@ This is our Warhammer-inspired mythology for a real, independent Windows researc
 
 **[Read the founding lore and the Techsorcist's Creed →](https://github.com/Windows-Errors/.github/blob/main/profile/LORE.md)**
 
+**[Enter the Sanctum of the Afflicted](https://github.com/Windows-Errors/The-Sanctum-of-the-Afflicted/discussions)** — the community home of the two temples and the Basilica of Broken Spirits.
+
 *Incertum Dominatus.*
 
 ---
@@ -106,7 +108,7 @@ Install the first available companion:
 
 ## Contribute to the chronicles
 
-Experiencing a documented error? Start in its repository, inspect the evidence and recovery guidance, then share your own case in Discussions where available. Include the exact error code, affected build, relevant logs or redacted excerpts, attempted remedies, and observed results.
+Experiencing a documented error? Start in its repository, inspect the evidence and recovery guidance, then share your own case in the [Sanctum](https://github.com/Windows-Errors/The-Sanctum-of-the-Afflicted/discussions) or the relevant repository's Discussions where available. Include the exact error code, affected build, relevant logs or redacted excerpts, attempted remedies, and observed results.
 
 Our knowledge is strongest when it can be independently examined, challenged, and reproduced.
 

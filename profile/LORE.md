@@ -50,6 +50,14 @@ What tales will come remains to be seen.
 
 ## The institutions of the order
 
+### The Sanctum of the Afflicted
+
+*Enter burdened. Depart absolved.*
+
+The sanctuary of the weary and downtrodden, home to the Temple of Woe, the Temple of Correction, and the Basilica of Broken Spirits.
+
+[Enter the Sanctum](https://github.com/Windows-Errors/The-Sanctum-of-the-Afflicted)
+
 ### The Temple of Woe
 
 *Where the unknown is brought before the Inquisition.*
@@ -76,7 +84,11 @@ The first chronicle:
 
 *Where the afflicted seek restoration.*
 
-The temple serves those facing known Windows errors. Petitioners may consult existing archives, seek guidance from fellow investigators, and compare evidence-backed recovery approaches. A known error does not imply that every machine has the same cause or requires the same remedy.
+The temple serves those facing known Windows errors. The afflicted may consult existing archives, seek guidance from fellow investigators, and compare evidence-backed recovery approaches. A known error does not imply that every machine has the same cause or requires the same remedy.
+
+### The Basilica of Broken Spirits
+
+The hall for general Windows conversation, where the weary may gather and exchange tales of the machine — no error code required.
 
 ## The cycle of the Inquisition
 
@@ -89,13 +101,13 @@ The temple serves those facing known Windows errors. Petitioners may consult exi
 
 > **What enters through Woe shall one day depart through Correction. No corruption shall remain beyond the light of the Emperor.**
 
-The two temples are the planned community institutions of the order. Their discussion spaces will be linked when they are established.
+The three halls of the Sanctum are the community institutions of the order. [Find the community in the Sanctum's Discussions](https://github.com/Windows-Errors/The-Sanctum-of-the-Afflicted/discussions).
 
 ## The Techsorcists
 
 Those who join the order beneath its banner and contribute to the investigation of corruption are known as **Techsorcists**.
 
-Petitioners bring forth their evidence. Techsorcists scrutinize it, challenge assumptions, and help preserve the knowledge recovered from the investigation. Honor comes from the quality of the evidence, not the number of commands issued or the certainty of a claim.
+The afflicted bring forth their evidence. Techsorcists scrutinize it, challenge assumptions, and help preserve the knowledge recovered from the investigation. Honor comes from the quality of the evidence, not the number of commands issued or the certainty of a claim.
 
 ## The Techsorcist's Creed
 
