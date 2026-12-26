@@ -2,6 +2,22 @@
 
 ![Windows Errors — The Chronicles of Machine Corruption](https://raw.githubusercontent.com/Windows-Errors/.github/main/profile/header.jpg)
 
+## The Lore of Ordo Ignotusmacto
+
+**THE EMPEROR PROTECTS. THE TECHSORCISTS INVESTIGATE.**
+
+When the machine is afflicted and its corruption lies beyond the prescribed rites, the order answers. The unknown is brought before the **Temple of Woe**, its evidence examined by the **Binahric Inquisition**, its secrets preserved within **The Indexes**, and the afflicted guided toward restoration through the **Temple of Correction**.
+
+> What enters through Woe shall one day depart through Correction. No corruption shall remain beyond the light of the Emperor.
+
+This is our Warhammer-inspired mythology for a real, independent Windows research project. The order's lore is authored by its founder; the technical knowledge is built through evidence and community contribution.
+
+**[Read the founding lore and the Techsorcist's Creed →](https://github.com/Windows-Errors/.github/blob/main/profile/LORE.md)**
+
+*Incertum Dominatus.*
+
+---
+
 ## From Windows Insider to Inquisitor
 
 My name is **David Dennison**.
