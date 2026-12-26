@@ -4,6 +4,10 @@
 
 ## The Lore of Ordo Ignotusmacto
 
+### Inquisitor Davorus Lycan Pettus, of House Ignotusmacto
+
+*Founder and overseer of Ordo Ignotusmacto, custodian of The Indexes.*
+
 **THE EMPEROR PROTECTS. THE TECHSORCISTS INVESTIGATE.**
 
 When the machine is afflicted and its corruption lies beyond the prescribed rites, the order answers. The unknown is brought before the **Temple of Woe**, its evidence examined by the **Binahric Inquisition**, its secrets preserved within **The Indexes**, and the afflicted guided toward restoration through the **Temple of Correction**.
